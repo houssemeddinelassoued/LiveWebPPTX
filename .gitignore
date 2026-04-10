@@ -1,0 +1,12 @@
+# Build output
+build/
+
+# Temp files
+*.tmp
+*.bak
+~$*
+Thumbs.db
+desktop.ini
+
+# Diagnostic files
+diag_*.ps1
